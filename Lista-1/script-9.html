@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JS</h1>
+    <h2>Escreva uma função que receba um array de objetos com nome e idade, e retorne um array apenas com os nomes das pessoas com mais de 18 anos.</h2>
+    <script>
+        function dados(pessoa){
+            return pessoa
+            .filter(p => p.idade > 18)
+            .map(p => p.nome);
+        }
+        let pessoa = [
+            {nome: "Ana", idade:34},
+            {nome: "Andre", idade:25},
+            {nome: "Marcos", idade:15},
+            {nome: "Carla", idade:5},
+            {nome: "Isabella", idade:8},
+            {nome: "João", idade:41},
+        ]
+
+        let resultado = dados(pessoa);
+        
+        document.write(resultado + "<br>")
+    </script>
+</body>
+</html>

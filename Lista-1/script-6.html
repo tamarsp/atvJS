@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JS</h1>
+    <h2>Crie uma função que receba um array de numeros e retorne a soma de todos os elementos usando reduce().</h2>
+    
+    <script>
+        function soma(numeros){
+            return numeros.reduce((acumulador, valorAtual) => acumulador + valorAtual, 0);
+
+        }
+        var arr = [1, 3, 4, 6, 8, 9];
+        var resultado = soma(arr);
+        document.write(arr + "<br>");
+        document.write(resultado + "<br>");
+
+    </script>
+</body>
+</html>

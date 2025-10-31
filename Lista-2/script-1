@@ -1,0 +1,77 @@
+/*let x = 10;
+if (x > 5) 
+{ console.log("Maior que 5"); }
+Maior que 5.
+*/
+
+/*let frutas = ["maça,", "banana", "laranja"];
+console.log(frutas[1]);
+Banama*/
+
+/*
+Qual funça,o nativa converte uma string em numero inteiro?
+ parseInt()
+*/
+
+/*
+Qual estrutura de repetiça,o e usada para percorrer um array?
+for
+*/
+
+/*
+Qual mé todo de array cria um novo array com os resultados de uma o aplicada a cada elemento?
+map()
+*/
+
+/*
+let idade = 18;let resultado = idade >= 18 ? "Adulto" : "Menor";console.log(resultado);
+Adulto
+*/
+
+/*
+O que o mé todo filter() faz em um array?
+Retorna elementos que satisfazem uma condiçã o
+*/
+
+/*
+let numeros = [1, 2, 3];let dobrados = numeros.map(n => n * 2);console.log(dobrados);
+[2, 4, 6]
+*/
+
+/*
+Qual mé todo retorna o ndice de um elemento em um array?
+indexOf()
+*/
+
+/*
+let pessoa = { nome: "Ana", idade: 25 };console.log(pessoa["nome"]);
+Ana
+*/
+
+/*
+let lista = [1, 2, 3, 4];let soma = lista.reduce((acc, val) => acc + val, 0);console.log(soma);
+10
+*/
+
+/*
+Qual é a diferença entre forEach() e map()?
+map() retorna um novo array, forEach() nã o
+*/
+
+/*
+let dados = [ { nome: "João", idade: 20 }, { nome: "Maria", idade: 30 }];let nomes = dados.map(p => p.nome);console.log(nomes);
+["João", "Maria"]
+*/
+
+/*
+let valores = [10, 20, 30];
+let resultado = valores.filter(v => v > 15).map(v => v / 2);console.log(resultado);
+[ 10, 15 ]
+*/
+
+/*
+let obj = { a: 1, b: 2, c: 3 };
+let soma = Object.values(obj).reduce((acc, val) => acc + val, 0);
+console.log(soma);
+6
+*/
